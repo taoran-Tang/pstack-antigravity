@@ -1,6 +1,6 @@
 ---
 name: poteto-agent
-description: Delegate subagent for code-writing and helper tasks spawned during a poteto-mode run. Use for delegates, not as the runner for poteto-mode itself. Reads the poteto-mode skill SKILL.md in full before any work, including its inline Principles index.
+description: "poteto-mode 执行期间派出的干活子 Agent，专门负责写代码和辅助任务；开工前会先通读 poteto-mode 技能和原则索引。"
 subagent: true
 mainAgent: false
 tools: [read_file, edit_file, write_file, run_command, manage_task, search_web]

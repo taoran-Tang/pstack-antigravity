@@ -1,6 +1,6 @@
 ---
 name: reflect
-description: Mine the active transcript for durable learnings and route each to a concrete edit on an existing skill. Use when the user says reflect.
+description: "复盘当前对话里踩过的坑和学到的经验，把可复用的结论沉淀成对现有技能的具体修改。适用于 /reflect。"
 ---
 
 # Reflect

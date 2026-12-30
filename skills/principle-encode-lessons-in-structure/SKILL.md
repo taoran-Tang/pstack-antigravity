@@ -1,6 +1,6 @@
 ---
 name: principle-encode-lessons-in-structure
-description: "Apply when you catch yourself writing the same instruction a second time, or notice a recurring correction. Encode the rule as a lint, metadata flag, runtime check, or script instead of more text."
+description: "当你发现自己第二次写同一条提醒时，别再补文字说明了，直接把它固化成 Lint、校验、脚本或类型约束。"
 ---
 
 # Encode Lessons in Structure

@@ -1,6 +1,6 @@
 ---
 name: principle-attack-the-premise
-description: "Apply when two or more fixes that share one premise have failed the same gate. Write the premise down and test it directly before you write another fix that assumes it."
+description: "当基于同一个假设的两次以上修复都卡在同一个地方时，先停下来直接验证这个假设本身是不是错了。"
 ---
 
 # Attack the Premise

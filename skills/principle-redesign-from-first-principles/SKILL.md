@@ -1,6 +1,6 @@
 ---
 name: principle-redesign-from-first-principles
-description: "Apply when integrating a new requirement into an existing design."
+description: "给老设计加新需求时，试着当成“第一天就有这个需求”来重新理顺，而不是硬打补丁挂在外面。"
 ---
 
 # Redesign From First Principles

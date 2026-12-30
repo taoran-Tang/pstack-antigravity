@@ -1,6 +1,6 @@
 ---
 name: principle-experience-first
-description: "Apply when product, UX, or feature-scope tradeoffs come up. Choose user delight over implementation convenience; ship fewer polished features over more rough ones."
+description: "面对产品体验和实现省事的权衡时，优先顾及用户用起来爽不爽；宁可少做几个但做精，也别堆一堆半成品。"
 ---
 
 # Experience First

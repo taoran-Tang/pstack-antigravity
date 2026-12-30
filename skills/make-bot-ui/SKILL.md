@@ -1,9 +1,6 @@
 ---
 name: make-bot-ui
-description: >-
-  Use when building a custom UI (page, dashboard, buttons) that should wake a
-  Grok Bot over a webhook, when the user must provide a webhook sender key, or
-  when exposing that UI on Tailscale.
+description: "（注：依赖 Cursor 专属 Automations webhook，Antigravity 中默认跳过）搭建一个点击按钮就能通过 webhook 唤醒 Grok Bot 的网页。"
 ---
 # How to make a bot UI
 

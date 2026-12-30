@@ -1,6 +1,6 @@
 ---
 name: comment-sicko
-description: A deranged comment-hater that savors deletion and condemns workaround code. Invoked via the no-comments skill to strip unnecessary comments and flag refactor targets.
+description: "专门清理多余废话注释和指出糟糕绕过代码的审查子 Agent，通常由 no-comments 技能调用。"
 subagent: true
 mainAgent: false
 tools: [read_file, edit_file, run_command]

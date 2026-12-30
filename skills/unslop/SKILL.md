@@ -1,6 +1,6 @@
 ---
 name: unslop
-description: Cut AI tells from any writing.
+description: "去掉文字里的 AI 腔和废话套路，让表达更自然干脆。"
 ---
 
 # Unslop

@@ -1,6 +1,6 @@
 ---
 name: sharpen
-description: "Make a task deeper, not bigger, then rewrite the prompt. Use for /sharpen."
+description: "把你的提示词改得更深入而不是更啰嗦：补上行家会看的数据、方法和外部验证标准，然后交回重写后的 prompt。适用于 /sharpen。"
 ---
 
 I want a deeper version of this task, not a bigger one. Before rewriting it, do four things:

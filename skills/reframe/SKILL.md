@@ -1,6 +1,6 @@
 ---
 name: reframe
-description: "Teach the expert words for what the operator is building, borrow words from neighboring fields that solved the same problem, then rewrite their description with them. Use for /reframe."
+description: "帮你把模糊的想法翻成行业里准确的术语，借鉴其他领域的同类解法，再重写一份清晰的需求描述。适用于 /reframe。"
 ---
 
 Teach the operator the expert words for what they are building. Start from their own files, code and description, not a summary.

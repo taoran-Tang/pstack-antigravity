@@ -2,12 +2,12 @@
   "name": "pstack",
   "displayName": "pstack (Antigravity)",
   "version": "0.15.51-agy.1",
-  "description": "Rigorous multi-step engineering workflows, playbooks, and principles ported from cursor/plugins/pstack to Antigravity.",
+  "description": "一套严谨的工程工作流、任务剧本和子 Agent 工具集，移植自 cursor/plugins/pstack，帮你在 Antigravity 里把活干细、查清根因、验证到位。",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
-    "Configure pstack models and reasoning tiers for this machine using setup-pstack",
-    "Use poteto-mode to investigate, reproduce, and fix a subtle bug with runtime proof",
-    "Review my current branch diff with interrogate and no-comments before opening a PR"
+    "帮我用 setup-pstack 配置这台电脑的模型档位",
+    "用 poteto-mode 复现并修复一个棘手的 Bug，最后给出运行证明",
+    "提交 PR 前，用 interrogate 和 no-comments 帮我审查当前分支改动"
   ],
   "author": {
     "name": "Lauren Tan (adapted for Antigravity by tanggaopeng)",

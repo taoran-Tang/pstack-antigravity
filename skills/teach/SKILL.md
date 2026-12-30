@@ -1,6 +1,6 @@
 ---
 name: teach
-description: "Explain a body of work plainly so a person actually understands it. Runs the `how` and `why` skills and weaves what they find into one clear explanation. Use for 'teach me this', 'help me really understand X', 'explain this change or subsystem to me'."
+description: "把一个改动或模块彻底讲明白：组合 how 和 why 的结果，用大白话和清晰结构教会你。适用于“给我讲懂 X”。"
 ---
 
 # Teach

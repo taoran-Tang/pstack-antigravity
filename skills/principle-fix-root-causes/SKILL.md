@@ -1,6 +1,6 @@
 ---
 name: principle-fix-root-causes
-description: "Apply when debugging. Trace each symptom back to the first place the system went wrong and fix it there. A guard is a fix only when the state it handles is legitimate."
+description: "修 Bug 时顺着现象一路查到系统第一次出错的地方从根上修；只有状态本身合法时，加防御判断才算修复。"
 ---
 
 # Fix Root Causes

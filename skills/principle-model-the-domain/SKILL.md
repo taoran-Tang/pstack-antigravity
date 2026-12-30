@@ -1,6 +1,6 @@
 ---
 name: principle-model-the-domain
-description: "Apply when writing stateful logic, or when code branches a lot or repeats a shape assumption across files."
+description: "写状态逻辑或到处是重复判断分支时，用结构化模型（状态机、类型、表驱动等）来表达业务，别散落一堆 if-else。"
 ---
 
 # Model the Domain

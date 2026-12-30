@@ -1,6 +1,6 @@
 ---
 name: poteto-mode
-description: poteto's agent style for concise, detailed responses, deliberate subagents, unslopped prose, simple code, and verified work. Use for poteto, /poteto-mode, or requests to work in this style.
+description: "pstack 主入口工作模式：自动挑剧本、拆步骤、派子 Agent、严控改动并要求实证验收。适用于 /poteto-mode 或复杂开发排查任务。"
 ---
 
 # Poteto mode

@@ -1,6 +1,6 @@
 ---
 name: create-formal-verification-skill
-description: "Generate a project-local skill that formally verifies the code where a bug costs the most and tests reach the least, in any language, with whichever verification tool fits. Use for /create-formal-verification-skill, \"model-check this race\", \"prove this invariant\", or when concurrency, retries, state machines, parsers, or unsafe code need more than tests."
+description: "为最容易出大问题、普通测试又很难覆盖的代码（并发、重试、状态机、解析器等）生成项目级形式化验证技能。适用于 /create-formal-verification-skill。"
 ---
 
 # Create a formal verification skill

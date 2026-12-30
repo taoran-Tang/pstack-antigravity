@@ -1,6 +1,6 @@
 ---
 name: no-comments
-description: "Spawn Comment Sicko, fix accepted findings, and offer encodings for claimed constraints."
+description: "调用 comment-sicko 清理改动里的多余废话注释，处理真正需要改代码的地方，并给出把注释约束转成代码/检查的建议。"
 ---
 
 # No comments

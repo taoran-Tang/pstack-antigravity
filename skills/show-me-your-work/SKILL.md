@@ -1,6 +1,6 @@
 ---
 name: show-me-your-work
-description: "Keep a reviewable decision trail for long-running or unattended work: a TSV log with one row per decision (what, why, evidence, result). Local by default; commit it when a reviewer needs the trail to trust the result. Use for /show-me-your-work, autonomous or multi-phase runs, or work a human reviews after stepping away."
+description: "在长任务或无人值守执行期间，用 TSV 文件按行记下每一步关键决策、原因、证据和结果，方便事后复盘审查。"
 ---
 
 # Show me your work

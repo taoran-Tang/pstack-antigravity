@@ -1,6 +1,6 @@
 ---
 name: interrogate
-description: "Use for \"interrogate\", \"adversarial review\", \"multi-model review\", \"challenge this\", \"stress test this code\", \"find blind spots\", or \"tear this apart\". Adversaries try to break a change or design, and only findings proven by a run survive."
+description: "让多个子 Agent 当“挑刺官”对改动或设计做对抗式审查，只有真能跑出问题的缺陷才算数。适用于 /interrogate 或提交前压测代码。"
 ---
 
 # Interrogate

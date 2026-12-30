@@ -1,6 +1,6 @@
 ---
 name: correct
-description: "Find the mistakes agents keep repeating in this repo and make each one impossible. Try architecture first, then types, then a lint whose error names the fix, then a test, and write docs last. Prove each check fails on a real past mistake. Repeat this each time the operator corrects you. Use for /correct."
+description: "找出 Agent 在这个仓库里反复犯的错，优先从架构、类型、Lint、测试层面根治（文档放最后），并用真实历史错误验证拦得住。适用于 /correct。"
 ---
 
 # Correct

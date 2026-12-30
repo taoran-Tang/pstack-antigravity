@@ -1,6 +1,6 @@
 ---
 name: principle-guard-the-context-window
-description: "Apply when context is filling up: large outputs, long files, repeated reads, fan-out planning. Route bulk to subagents; keep summaries in the main thread, not raw payloads."
+description: "上下文快被大日志、长文件或并发任务塞爆时，把脏活累活交给子 Agent，主对话只留精简结论。"
 ---
 
 # Guard the Context Window

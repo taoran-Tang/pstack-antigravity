@@ -1,6 +1,6 @@
 ---
 name: principle-migrate-callers-then-delete-legacy-apis
-description: "Apply when introducing a new internal API while old callers still exist. Migrate callers and delete the old API in the same wave instead of preserving compatibility layers."
+description: "推出新的内部接口时，顺手把老调用方一次性全迁过去并删掉旧接口，别留兼容性包袱。"
 ---
 
 # Migrate Callers Then Delete Legacy APIs

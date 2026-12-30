@@ -1,6 +1,6 @@
 ---
 name: figure-it-out
-description: "Design an auditable playbook when no narrower one fits: a large migration, an ambitious multi-part change, or work a human reviews after stepping away. Scales rigor to the task, runs a hypothesis loop, and logs decisions. Use for /figure-it-out or 'figure it out'."
+description: "当现成剧本不够用时（比如大迁移、跨模块大改、需要离开后回来审查的任务），先设计一套可追踪、有验证闭环的执行方案。适用于 /figure-it-out。"
 ---
 
 # Figure it out

@@ -1,6 +1,6 @@
 ---
 name: why
-description: "Use for 'why does X work this way', 'why we picked Y', design rationale, regressions, postmortems, or data-backed thresholds. Returns a cited read on decisions and tradeoffs. Use how for runtime behavior."
+description: "查清某个设计“为什么这么做”、某段代码背后的历史背景、权衡取舍或问题复盘（基于提交和讨论记录，不靠猜）。"
 ---
 
 # Why

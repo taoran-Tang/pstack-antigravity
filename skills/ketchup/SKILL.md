@@ -1,6 +1,6 @@
 ---
 name: ketchup
-description: "Catch the user up on what changed in this chat since their last message, in plain words and small visuals. List every item waiting on them with what they need to decide it from the reply alone. Use for /ketchup."
+description: "用大白话加简明示意图，帮你快速补课：上次你说话之后这段对话改了什么、还有哪些事等你拍板。"
 ---
 
 # Ketchup

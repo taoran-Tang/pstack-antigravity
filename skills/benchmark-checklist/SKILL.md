@@ -1,6 +1,6 @@
 ---
 name: benchmark-checklist
-description: "Vet a perf measurement (limiter, tuning, limits, errors, repeatability, relevance, and whether the work happened) before you report or act on it. Use when you run a benchmark or report a speedup or regression you measured."
+description: "在汇报性能提升/回退或据此做决策前，核查压测结果是否靠谱（瓶颈、参数、报错、可重复性、端到端相关性）。"
 ---
 
 # Benchmark checklist

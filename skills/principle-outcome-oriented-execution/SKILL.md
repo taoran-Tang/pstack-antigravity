@@ -1,6 +1,6 @@
 ---
 name: principle-outcome-oriented-execution
-description: "Apply during planned rewrites and migrations with explicit phase boundaries. Converge on the target architecture; don't preserve smooth intermediate states with throwaway compatibility code."
+description: "做有明确阶段边界的重写或迁移时，直接收敛到目标架构，别为了平滑过渡堆一堆用完就扔的兼容代码。"
 ---
 
 # Outcome-Oriented Execution

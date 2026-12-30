@@ -1,6 +1,6 @@
 ---
 name: principle-make-operations-idempotent
-description: "Apply when designing commands, lifecycle steps, or processing loops that run amid crashes, restarts, and retries. Converge to the same end state regardless of partial prior runs."
+description: "设计可能遇到崩溃、重启或重试的命令和流程时，保证不管中途跑过几次，最后都能收敛到同一个正确状态。"
 ---
 
 # Make Operations Idempotent

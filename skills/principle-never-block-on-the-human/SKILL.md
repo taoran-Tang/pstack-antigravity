@@ -1,6 +1,6 @@
 ---
 name: principle-never-block-on-the-human
-description: "Apply when tempted to ask 'should I do X?' on reversible work."
+description: "可逆的小事别老问“要不要我做 X”，直接做完给出结果，让用户需要时再纠正。"
 ---
 
 # Never Block on the Human

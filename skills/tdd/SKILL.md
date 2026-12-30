@@ -1,6 +1,6 @@
 ---
 name: tdd
-description: "Use only when the user explicitly asks for TDD, a failing test, or a regression test, OR when the bug has an obvious cheap local test target. Skip when the test path is unclear, expensive, integration-heavy, or not requested."
+description: "测试驱动开发：只在你明确要求 TDD/写回归测试，或 Bug 有现成低成本本地测试时使用（先写失败测试再修）。"
 ---
 
 # TDD Bug Fix

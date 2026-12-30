@@ -1,6 +1,6 @@
 ---
 name: principle-type-system-discipline
-description: "Apply when designing types, reviewing a function signature, or writing code in any statically-typed language. Make illegal states unrepresentable, brand semantic primitives, parse external data at boundaries, exhaust variants, derive from authoritative schemas."
+description: "在静态类型语言里设计类型和签名时，让非法状态写不出来，在边界解析外部数据，枚举分支处理完整。"
 ---
 
 # Type System Discipline

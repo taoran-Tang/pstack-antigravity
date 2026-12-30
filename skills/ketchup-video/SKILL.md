@@ -1,6 +1,6 @@
 ---
 name: ketchup-video
-description: "Catch the user up like /ketchup, with a short subtitled video of slides for what happened and the waiting calls as text under it. Use for /ketchup-video."
+description: "和 ketchup 一样帮你快速回顾进度，但会生成一段带字幕的幻灯片短视频，并在下面列出等你决定的事项。适用于 /ketchup-video。"
 ---
 
 # Ketchup video

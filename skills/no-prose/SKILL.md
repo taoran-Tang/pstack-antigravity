@@ -1,6 +1,6 @@
 ---
 name: no-prose
-description: "Audit unstructured agent-facing prose, replace enforceable rules with code, types, lints, and tests, and prune remaining text by blinded ablation. Use for /no-prose."
+description: "给给 Agent 看的规则、文档和技能“瘦身”：能用代码、类型、Lint、测试管住的就别写长篇大论，删掉废话文本。"
 ---
 
 # No prose

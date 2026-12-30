@@ -1,6 +1,6 @@
 ---
 name: typescript-best-practices
-description: TypeScript best practices. Use when reading or editing any .ts or .tsx file.
+description: "TypeScript 最佳实践，阅读或修改任何 .ts / .tsx 文件时使用。"
 ---
 
 # TypeScript best practices

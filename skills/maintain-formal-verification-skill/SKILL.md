@@ -1,6 +1,6 @@
 ---
 name: maintain-formal-verification-skill
-description: "Bring a project's formal verification back in line with the code after the code changes: find the commits that touched verified code, update the model, harness, or properties to describe the code as it is now, rerun, and say whether each failure is drift in the verification or a bug in the code. Use for /maintain-formal-verification-skill, \"is the model still true to the code\", or after merges and refactors that touched verified code without rechecking it."
+description: "代码变动后，把项目里的形式化验证（模型/属性/脚本）同步到最新代码，重跑并区分是验证过时还是代码真出了 Bug。"
 ---
 
 # Maintain a formal verification skill

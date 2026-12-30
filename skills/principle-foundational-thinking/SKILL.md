@@ -1,6 +1,6 @@
 ---
 name: principle-foundational-thinking
-description: "Apply before writing logic: choosing core types and data structures, sequencing scaffold-vs-feature work, asking what concurrent actors share. Get the data structures right so downstream code becomes obvious."
+description: "写逻辑前先把核心类型、数据结构、脚手架顺序和并发共享的东西想清楚；数据结构对了，后面的代码自然顺。"
 ---
 
 # Foundational Thinking

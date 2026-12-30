@@ -1,6 +1,6 @@
 ---
 name: principle-build-the-lever
-description: "Apply to any non-trivial work, not just bulk work: edits, migrations, analyses, checks. Build the tool that does it or proves it (codemod, script, generator, or a skill your subagents follow) instead of working by hand. The tool is the artifact a reviewer can rerun."
+description: "做非平凡任务时（迁移、批量改、分析、校验），先造可复用的脚本或工具来干活和证明结果，别纯靠手工搬砖。"
 ---
 
 # Build the Lever

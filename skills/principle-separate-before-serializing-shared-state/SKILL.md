@@ -1,6 +1,6 @@
 ---
 name: principle-separate-before-serializing-shared-state
-description: "Apply when concurrent actors might write to the same file, branch, key, or state object. Eliminate the sharing first; serialize structurally only when one shared writer is a real invariant."
+description: "多个并发任务可能同时改同一份文件或状态时，先拆开避免共享；只有必须单写时才加锁串行化。"
 ---
 
 # Separate Before Serializing Shared State

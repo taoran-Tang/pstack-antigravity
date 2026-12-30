@@ -1,6 +1,6 @@
 ---
 name: create-verification-skill
-description: "Generate a project-local verification skill that drives your app the way a user does — any language, framework, or platform. Use for /create-verification-skill, \"make a control skill for this repo\", or when a project has no scripted way to prove UI/CLI/service behavior."
+description: "生成项目本地的验证技能，教 Agent 像真实用户一样启动和操作你的应用来证明改动没问题。适用于 /create-verification-skill。"
 ---
 
 # Create a verification skill

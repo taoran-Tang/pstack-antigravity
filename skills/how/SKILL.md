@@ -1,6 +1,6 @@
 ---
 name: how
-description: "Use for \"how does X work\", code walkthroughs before changing something, and placement / ownership / layering questions (\"where should this live\", \"which package owns this\", \"is this the right layer\"). Explains subsystem architecture, runtime flow, onboarding mental models. Use why for motivation."
+description: "搞清楚某个模块是怎么跑的、代码放哪一层最合适，讲清架构、运行流程和归属边界（想知道为什么这么写请用 why）。"
 ---
 
 # How

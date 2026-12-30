@@ -1,6 +1,6 @@
 ---
 name: setup-pstack
-description: Configure which Antigravity subagent model tiers pstack uses per role and at what budget. Writes ~/.gemini/config/rules/pstack-models.md to override skill defaults. Use for /setup-pstack, "configure pstack models", "pstack budget", or changing pstack model choices.
+description: "配置 Antigravity 子 Agent 在不同岗位上用的模型档位（inherit / pro / flash / flash_lite）和预算，生成 ~/.gemini/config/rules/pstack-models.md。适用于 /setup-pstack。"
 ---
 
 # Setup pstack (Antigravity)

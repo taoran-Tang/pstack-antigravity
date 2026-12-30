@@ -1,6 +1,6 @@
 ---
 name: principle-minimize-reader-load
-description: "Apply when reviewing or shaping code that's hard to trace. Count layers between question and answer, and hidden state in the reader's head; collapse one-caller wrappers and shrink mutable scope."
+description: "代码绕得难读时，减少看懂一个问题要跳的层数和脑补的隐状态，合并只有一个调用方的封装。"
 ---
 
 # Minimize Reader Load

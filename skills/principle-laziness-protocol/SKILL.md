@@ -1,6 +1,6 @@
 ---
 name: principle-laziness-protocol
-description: "Apply when refactoring, evaluating diff size, or tempted to add abstractions, layers, or signal threading. Bias toward deletion and the smallest change that solves the problem."
+description: "重构、控 diff 或想加抽象层时，能删就删，优先用最小改动解决问题，别过度设计。"
 ---
 
 # Laziness Protocol

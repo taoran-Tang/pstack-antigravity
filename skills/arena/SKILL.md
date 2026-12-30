@@ -1,6 +1,6 @@
 ---
 name: arena
-description: "Spawn N parallel candidates at the same task, pick a base, graft the strongest parts of the losers into it. Use for /arena, 'arena this', 'throw it in the arena', or when one attempt at a non-trivial artifact would lock in the wrong shape."
+description: "让多个子 Agent 并行各写一版同一个任务，挑出最好的底子，再把其他方案里的亮点融合进来。适用于 /arena 或不想一次定死设计。"
 ---
 
 # Arena
