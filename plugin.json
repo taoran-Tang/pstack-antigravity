@@ -10,9 +10,9 @@
     "提交 PR 前，用 interrogate 和 no-comments 帮我审查当前分支改动"
   ],
   "author": {
-    "name": "Lauren Tan (adapted for Antigravity by tanggaopeng)",
+    "name": "Lauren Tan (adapted for Antigravity by taoran-Tang)",
     "url": "https://github.com/cursor/plugins/tree/main/pstack"
   },
-  "homepage": "https://github.com/tanggaopeng/pstack-antigravity",
-  "repository": "https://github.com/tanggaopeng/pstack-antigravity"
+  "homepage": "https://github.com/taoran-Tang/pstack-antigravity",
+  "repository": "https://github.com/taoran-Tang/pstack-antigravity"
 }

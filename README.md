@@ -27,13 +27,13 @@
 ### 方式一：全局安装（推荐，所有项目可用）
 
 ```bash
-git clone https://github.com/tanggaopeng/pstack-antigravity.git ~/.gemini/config/plugins/pstack
+git clone https://github.com/taoran-Tang/pstack-antigravity.git ~/.gemini/config/plugins/pstack
 ```
 
 ### 方式二：工作区级安装（仅当前项目可用）
 
 ```bash
-git clone https://github.com/tanggaopeng/pstack-antigravity.git .agents/plugins/pstack
+git clone https://github.com/taoran-Tang/pstack-antigravity.git .agents/plugins/pstack
 ```
 
 安装完成后，Antigravity 会自动发现并加载插件（可在 Customizations 页面查看或开关）。
