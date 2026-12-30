@@ -1,0 +1,18 @@
+{
+  "name": "pstack",
+  "displayName": "pstack (Antigravity)",
+  "version": "0.15.51-agy.1",
+  "description": "Rigorous multi-step engineering workflows, playbooks, and principles ported from cursor/plugins/pstack to Antigravity.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Configure pstack models and reasoning tiers for this machine using setup-pstack",
+    "Use poteto-mode to investigate, reproduce, and fix a subtle bug with runtime proof",
+    "Review my current branch diff with interrogate and no-comments before opening a PR"
+  ],
+  "author": {
+    "name": "Lauren Tan (adapted for Antigravity by tanggaopeng)",
+    "url": "https://github.com/cursor/plugins/tree/main/pstack"
+  },
+  "homepage": "https://github.com/tanggaopeng/pstack-antigravity",
+  "repository": "https://github.com/tanggaopeng/pstack-antigravity"
+}
