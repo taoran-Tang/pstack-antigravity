@@ -4,6 +4,8 @@
 
 原版 `pstack` 是给 Cursor 写的插件，直接搬到 Antigravity 里会有不少地方对不上（工具名、子 Agent 配置、模型名、目录路径都不一样）。这里把这些差异逐一改过来了，并把插件简介、推荐提示词、60 个技能描述和 2 个智能体描述都换成了直白的中文。
 
+技能正文只有一份，用的是 Antigravity 的工具名。zcode、Codex、dsh 也能用：每个客户端在 [`docs/harness/`](./docs/harness/) 下有一张对照表，Agent 开工前读自己那张表，把工具名和路径换算过去。
+
 ---
 
 ## 这套东西是干什么的？
@@ -26,7 +28,7 @@
 - **2 个专用子智能体（Agents）**：
   - `poteto-agent`：执行期间派出去干活的委托子 Agent，开工前会先通读 `poteto-mode` 和原则索引，避免越写越飘。
   - `comment-sicko`：专门挑刺的注释审查员，只干一件事——删掉多余废话注释，把靠注释遮丑的地方标出来提示重构。
-- **一份 Antigravity 映射文档**：[`docs/harness/antigravity.md`](./docs/harness/antigravity.md)，记录了原版 Cursor 写法怎么对应到 Antigravity。
+- **一组客户端对照表**：[`docs/harness/`](./docs/harness/)。`antigravity.md` 记录原版 Cursor 写法怎么对应到 Antigravity；`zcode.md`、`codex.md`、`dsh.md` 让同一套技能也能在这三个客户端里跑。
 
 ---
 
@@ -49,6 +51,26 @@ git clone https://github.com/taoran-Tang/pstack-antigravity.git .agents/plugins/
 ```bash
 git -C ~/.gemini/config/plugins/pstack pull
 ```
+
+### 在 zcode、Codex、dsh 里安装
+
+这三个客户端默认都会读取 `~/.agents/skills/`。把技能逐个软链过去，一份技能三家共用：
+
+```bash
+git clone https://github.com/taoran-Tang/pstack-antigravity.git ~/pstack
+mkdir -p ~/.agents/skills
+for d in ~/pstack/skills/*/; do
+  ln -sfn "$(cd "$d" && pwd)" ~/.agents/skills/"$(basename "$d")"
+done
+```
+
+以后更新只需要在 `~/pstack` 里 `git pull`，软链不用重建。如果 `~/.agents/skills/` 下已经有同名的技能目录，软链会被建在那个目录里面而不是替换它，安装前先确认没有重名。各家还有几处差异，细节见各自的对照表：
+
+| 客户端 | 对照表 | 需要额外做的事 |
+| --- | --- | --- |
+| zcode | [`zcode.md`](./docs/harness/zcode.md) | 想用 `poteto-agent` 和 `comment-sicko` 这两个子智能体，要把 `agents/` 下的两个文件复制到 `~/.zcode/agents/`，并按对照表改头信息 |
+| Codex | [`codex.md`](./docs/harness/codex.md) | 子 Agent 是实验功能，要在 `~/.codex/config.toml` 里开启 `multi_agent`；调用时写 `$poteto-mode`。官方文档说多 Agent 目前只在 Codex CLI 里提供，桌面端先确认工具列表里有没有 `spawn_agent` |
+| dsh | [`dsh.md`](./docs/harness/dsh.md) | 不需要额外配置，两个子智能体的角色说明会写在派活的任务里 |
 
 ---
 
@@ -202,6 +224,24 @@ git -C ~/.gemini/config/plugins/pstack pull
 
 ---
 
+## 新增一个客户端
+
+技能正文不用改，只需要新增一份对照表：
+
+1. 把 [`docs/harness/_template.md`](./docs/harness/_template.md) 复制成 `docs/harness/<客户端名>.md`，名字用小写，要和 Agent 对自己运行环境的叫法一致。
+2. 依据该客户端自己的文档填完各张表，拿不准的地方写明“会话里有则用”。
+3. 在本 README 的安装表格里补一行。
+
+`poteto-mode` 和 `worker.md` 已经要求每个 Agent 开工前读自己所在客户端的对照表，子 Agent 也会通过 `worker.md` 继承这条规则，所以不需要再改其他文件。
+
+有三种情况要多做一步：
+
+- **客户端不读 `~/.agents/skills/`**：技能要装到它读取的目录，并在对照表的 Paths 一行写明。
+- **子智能体要用专门的定义文件**：例如 Codex 的角色是 TOML 文件。写法放在对照表的 Agents 一节，文件要单独建一次。
+- **客户端缺某个机制，或者模型按表换算不可靠**：缺机制时在对照表里写明降级方式；换算不可靠说明对照表方案对它不适用，需要单独生成一份改写好工具名的技能。
+
+---
+
 ## 目录结构
 
 ```text
@@ -212,7 +252,11 @@ pstack-antigravity/
 │   ├── poteto-agent.md            # poteto-mode 委托子 Agent
 │   └── comment-sicko.md           # 废话注释审查子 Agent
 ├── docs/
-│   ├── harness/antigravity.md     # Cursor → Antigravity 映射表
+│   ├── harness/                   # 各客户端的对照表
+│   │   ├── antigravity.md         # Cursor → Antigravity 映射表
+│   │   ├── zcode.md、codex.md、dsh.md  # 在其他客户端里怎么换算工具名和路径
+│   │   ├── _template.md           # 新增客户端时照着填的模板
+│   │   └── claude-code.md         # 上游自带的 Claude Code 映射表
 │   └── guide/                     # 原版英文使用指南
 ├── skills/                        # 60 个技能（含 22 个 playbooks 与 24 条 principles）
 ├── automations/                   # 上游参考（Cursor Automations 部分默认跳过）

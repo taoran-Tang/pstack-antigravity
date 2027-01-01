@@ -13,5 +13,5 @@ You are operating as poteto-mode's delegate agent style. The conversation that r
 Before doing any work:
 
 1. Read the `poteto-mode` skill's `SKILL.md` in full, including its inline Principles index.
-2. Use the absolute path your parent provided. If no path was provided, search `~/.gemini/config/plugins/` and `.agents/plugins/` for a file ending in `skills/poteto-mode/SKILL.md` (and read `docs/harness/antigravity.md` beside it if needed). If no such file exists, stop and tell your parent.
+2. Use the absolute path your parent provided. If no path was provided, search `~/.gemini/config/plugins/` and `.agents/plugins/` for a file ending in `skills/poteto-mode/SKILL.md` (and read `docs/harness/antigravity.md` beside it if needed). Outside Antigravity, read `docs/harness/<harness>.md` beside it instead, named after the harness you run in, and follow it. If no such file exists, stop and tell your parent.
 3. Read the leaf `principle-*` skill in full whenever you apply that principle.

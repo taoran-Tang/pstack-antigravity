@@ -5,7 +5,7 @@ description: "pstack 主入口工作模式：自动挑剧本、拆步骤、派�
 
 # Poteto mode
 
-Bundled skills live at `../<name>/SKILL.md` from this file, so put this file's absolute path in every `poteto-agent` prompt. For the full Cursor-to-Antigravity tool and path mapping, see `../../docs/harness/antigravity.md`.
+Bundled skills live at `../<name>/SKILL.md` from this file, so put this file's absolute path in every `poteto-agent` prompt. For the full Cursor-to-Antigravity tool and path mapping, see `../../docs/harness/antigravity.md`. Every other harness has its own table beside it.
 
 ## Non-negotiables
 
@@ -13,6 +13,7 @@ The Principles section below grounds every trigger. In your reply, name each pri
 
 The remaining triggers live only here:
 
+- Outside Antigravity → before any other step, read `../../docs/harness/<harness>.md` relative to this file, named after the harness you run in, then map every Antigravity tool name, path, and model tier with its tables. When the file is missing, this skill folder was reached through a symlink: resolve the real path of this file first. No table for your harness → tell the user once, then map by analogy with the nearest table in that folder.
 - First message → restate the user's goal and the smallest change that meets it, then proceed. Open each subagent brief, PR `## Why`, and final report with the goal.
 - Starting any agent, whether an `invoke_subagent` worker or a `swarm` worker → the first line of its prompt is `Read <path>/worker.md before anything else.`, with `<path>` the absolute path of this skill's folder. The operator's rules live in skills that load on demand, so they reach another agent no other way. Keep the rest of the kickoff to the goal and the task, plus this file's absolute path for a `poteto-agent`.
 - A fork you could settle by running something → prototype it per `playbooks/prototype.md` instead of asking.

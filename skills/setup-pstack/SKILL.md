@@ -7,6 +7,8 @@ description: "配置 Antigravity 子 Agent 在不同岗位上用的模型档位�
 
 Write `~/.gemini/config/rules/pstack-models.md`, a global Antigravity rule (no frontmatter, always on) that sets pstack's `invoke_subagent` `Model` tier per role.
 
+Not in Antigravity → read `../../docs/harness/<harness>.md` relative to this file first, named after the harness you run in, and follow its "Models and setup-pstack" section wherever this skill names a tier value or a file path. When the file is missing, resolve the real path of this file first.
+
 ## Steps
 
 ### 1. Detect available model tiers
