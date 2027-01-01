@@ -1,6 +1,6 @@
 # pstack-antigravity
 
-这个仓库是 [cursor/plugins/pstack](https://github.com/cursor/plugins/tree/main/pstack)（v0.15.51，作者 Lauren Tan / [@poteto](https://x.com/poteto)，MIT 协议）的 **Google Antigravity 适配版**。
+这个仓库是 [cursor/plugins/pstack](https://github.com/cursor/plugins/tree/main/pstack)（v0.15.51，作者 Lauren Tan / [@poteto](https://x.com/poteto)，MIT 协议）的 **Google Antigravity 适配版**，同时可以通过对照表在 zcode、Codex、dsh 里使用。
 
 原版 `pstack` 是给 Cursor 写的插件，直接搬到 Antigravity 里会有不少地方对不上（工具名、子 Agent 配置、模型名、目录路径都不一样）。这里把这些差异逐一改过来了，并把插件简介、推荐提示词、60 个技能描述和 2 个智能体描述都换成了直白的中文。
 
@@ -34,13 +34,13 @@
 
 ## 安装
 
-### 全局安装（所有项目都能用，推荐）
+### 在 Antigravity 里全局安装（所有项目都能用，推荐）
 
 ```bash
 git clone https://github.com/taoran-Tang/pstack-antigravity.git ~/.gemini/config/plugins/pstack
 ```
 
-### 工作区安装（只在当前项目生效）
+### 在 Antigravity 里工作区安装（只在当前项目生效）
 
 ```bash
 git clone https://github.com/taoran-Tang/pstack-antigravity.git .agents/plugins/pstack
@@ -90,7 +90,7 @@ done
 - `large`：写代码、修 Bug、重构、评审等主力角色切到 `pro`。
 - `small`：批量干活的 worker 用 `flash`，省额度也更快。
 
-不跑这一步也没关系，默认全部走 `inherit`。
+不跑这一步也没关系，默认全部走 `inherit`。在其他客户端里，模型配置的写法见各自对照表的 Models and setup-pstack 一节。
 
 ### 第二步：平时干活就用 `poteto-mode`
 
@@ -111,6 +111,8 @@ done
 ```text
 用 poteto-mode 规划把旧鉴权迁到新 SDK 的分阶段方案，先出计划，别动代码。
 ```
+
+调用方式随客户端不同：Antigravity 和 zcode 里直接在对话里说要使用 `poteto-mode`，Codex 里写 `$poteto-mode`，dsh 里写 `/poteto-mode`。
 
 想让某个项目长期按这个习惯干活，可以在项目根目录的 `AGENTS.md` 或 `GEMINI.md` 里加一句：非平凡的开发和排查任务优先走 `poteto-mode`。
 
