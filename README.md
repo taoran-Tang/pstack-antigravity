@@ -1,10 +1,10 @@
 # pstack-antigravity
 
-这个仓库是 [cursor/plugins/pstack](https://github.com/cursor/plugins/tree/main/pstack)（v0.15.51，作者 Lauren Tan / [@poteto](https://x.com/poteto)，MIT 协议）的 **Google Antigravity 适配版**，同时可以通过对照表在 zcode、Codex、dsh 里使用。
+这个仓库是 [cursor/plugins/pstack](https://github.com/cursor/plugins/tree/main/pstack)（v0.15.51，作者 Lauren Tan / [@poteto](https://x.com/poteto)，MIT 协议）的 **Google Antigravity 适配版**，同时可以通过对照表在 zcode、Codex、dsh、Trae、Qoder 里使用。
 
 原版 `pstack` 是给 Cursor 写的插件，直接搬到别的客户端里会有不少地方对不上（工具名、子 Agent 配置、模型名、目录路径都不一样）。这里以 Antigravity 为基准，把这些差异逐一改过来了，并把插件简介、推荐提示词、60 个技能描述和 2 个智能体描述都换成了直白的中文。
 
-技能正文只有一份，用的是 Antigravity 的工具名。zcode、Codex、dsh 也能用：每个客户端在 [`docs/harness/`](./docs/harness/) 下有一张对照表，Agent 开工前读自己那张表，把工具名和路径换算过去。
+技能正文只有一份，用的是 Antigravity 的工具名。zcode、Codex、dsh、Trae、Qoder 也能用：每个客户端在 [`docs/harness/`](./docs/harness/) 下有一张对照表，Agent 开工前读自己那张表，把工具名和路径换算过去。
 
 ---
 
@@ -28,7 +28,7 @@
 - **2 个专用子智能体（Agents）**：
   - `poteto-agent`：执行期间派出去干活的委托子 Agent，开工前会先通读 `poteto-mode` 和原则索引，避免越写越飘。
   - `comment-sicko`：专门挑刺的注释审查员，只干一件事——删掉多余废话注释，把靠注释遮丑的地方标出来提示重构。
-- **一组客户端对照表**：[`docs/harness/`](./docs/harness/)。`antigravity.md` 记录原版 Cursor 写法怎么对应到 Antigravity；`zcode.md`、`codex.md`、`dsh.md` 让同一套技能也能在这三个客户端里跑。
+- **一组客户端对照表**：[`docs/harness/`](./docs/harness/)。`antigravity.md` 记录原版 Cursor 写法怎么对应到 Antigravity；`zcode.md`、`codex.md`、`dsh.md`、`trae.md`、`qoder.md` 让同一套技能也能在这五个客户端里跑。
 
 ---
 
@@ -52,9 +52,9 @@ git clone https://github.com/taoran-Tang/pstack-antigravity.git .agents/plugins/
 git -C ~/.gemini/config/plugins/pstack pull
 ```
 
-### 在 zcode、Codex、dsh 里安装
+### 在 zcode、Codex、dsh、Trae、Qoder 里安装
 
-这三个客户端默认都会读取 `~/.agents/skills/`。把技能逐个软链过去，一份技能三家共用：
+zcode、Codex、dsh、Trae 默认都会读取 `~/.agents/skills/`。把技能逐个软链过去，一份技能四家共用：
 
 ```bash
 git clone https://github.com/taoran-Tang/pstack-antigravity.git ~/pstack
@@ -64,13 +64,15 @@ for d in ~/pstack/skills/*/; do
 done
 ```
 
-以后更新只需要在 `~/pstack` 里 `git pull`，软链不用重建。如果 `~/.agents/skills/` 下已经有同名的技能目录，软链会被建在那个目录里面而不是替换它，安装前先确认没有重名。各家还有几处差异，细节见各自的对照表：
+以后更新只需要在 `~/pstack` 里 `git pull`，软链不用重建。Qoder 的技能目录是 `~/.qoder-cn/skills/`，把上面循环里的目标目录换成它再执行一次（国际版 Qoder 用 `~/.qoder/skills/`）。如果 `~/.agents/skills/` 下已经有同名的技能目录，软链会被建在那个目录里面而不是替换它，安装前先确认没有重名。各家还有几处差异，细节见各自的对照表：
 
 | 客户端 | 对照表 | 需要额外做的事 |
 | --- | --- | --- |
 | zcode | [`zcode.md`](./docs/harness/zcode.md) | 想用 `poteto-agent` 和 `comment-sicko` 这两个子智能体，要把 `agents/` 下的两个文件复制到 `~/.zcode/agents/`，并按对照表改头信息 |
 | Codex | [`codex.md`](./docs/harness/codex.md) | 子 Agent 是实验功能，要在 `~/.codex/config.toml` 里开启 `multi_agent`；调用时写 `$poteto-mode`。官方文档说多 Agent 目前只在 Codex CLI 里提供，桌面端先确认工具列表里有没有 `spawn_agent` |
 | dsh | [`dsh.md`](./docs/harness/dsh.md) | 不需要额外配置，两个子智能体的角色说明会写在派活的任务里 |
+| Trae | [`trae.md`](./docs/harness/trae.md) | 不需要额外配置。Trae 的子智能体不能再派子智能体，所有派活都由主 Agent 完成 |
+| Qoder | [`qoder.md`](./docs/harness/qoder.md) | 想用 `poteto-agent` 和 `comment-sicko` 这两个子智能体，要把 `agents/` 下的两个文件复制到 `~/.qoder-cn/agents/`，按对照表改头信息，然后执行 `/agents reload` |
 
 ---
 
@@ -112,7 +114,7 @@ done
 用 poteto-mode 规划把旧鉴权迁到新 SDK 的分阶段方案，先出计划，别动代码。
 ```
 
-调用方式随客户端不同：Antigravity 和 zcode 里直接在对话里说要使用 `poteto-mode`，Codex 里写 `$poteto-mode`，dsh 里写 `/poteto-mode`。
+调用方式随客户端不同：Antigravity 和 zcode 里直接在对话里说要使用 `poteto-mode`，Codex 里写 `$poteto-mode`，dsh、Trae、Qoder 里写 `/poteto-mode`。
 
 想让某个项目长期按这个习惯干活，可以在项目根目录的 `AGENTS.md` 或 `GEMINI.md` 里加一句：非平凡的开发和排查任务优先走 `poteto-mode`。
 
@@ -256,7 +258,7 @@ pstack-antigravity/
 ├── docs/
 │   ├── harness/                   # 各客户端的对照表
 │   │   ├── antigravity.md         # Cursor → Antigravity 映射表
-│   │   ├── zcode.md、codex.md、dsh.md  # 在其他客户端里怎么换算工具名和路径
+│   │   ├── zcode.md、codex.md、dsh.md、trae.md、qoder.md  # 在其他客户端里怎么换算工具名和路径
 │   │   ├── _template.md           # 新增客户端时照着填的模板
 │   │   └── claude-code.md         # 上游自带的 Claude Code 映射表
 │   └── guide/                     # 原版英文使用指南
