@@ -2,7 +2,7 @@
 
 这个仓库是 [cursor/plugins/pstack](https://github.com/cursor/plugins/tree/main/pstack)（v0.15.51，作者 Lauren Tan / [@poteto](https://x.com/poteto)，MIT 协议）的 **Google Antigravity 适配版**，同时可以通过对照表在 zcode、Codex、dsh 里使用。
 
-原版 `pstack` 是给 Cursor 写的插件，直接搬到 Antigravity 里会有不少地方对不上（工具名、子 Agent 配置、模型名、目录路径都不一样）。这里把这些差异逐一改过来了，并把插件简介、推荐提示词、60 个技能描述和 2 个智能体描述都换成了直白的中文。
+原版 `pstack` 是给 Cursor 写的插件，直接搬到别的客户端里会有不少地方对不上（工具名、子 Agent 配置、模型名、目录路径都不一样）。这里以 Antigravity 为基准，把这些差异逐一改过来了，并把插件简介、推荐提示词、60 个技能描述和 2 个智能体描述都换成了直白的中文。
 
 技能正文只有一份，用的是 Antigravity 的工具名。zcode、Codex、dsh 也能用：每个客户端在 [`docs/harness/`](./docs/harness/) 下有一张对照表，Agent 开工前读自己那张表，把工具名和路径换算过去。
 
